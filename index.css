@@ -1,0 +1,120 @@
+html, body {
+    margin: 0 auto;
+    padding: 0;
+    font-family: "Source Sans 3", sans-serif;
+    width: 400px;
+    text-align: center;
+}
+
+body {
+    background: #C6C6C6;
+}
+/*header*/
+#logo {
+    width: 130px
+}
+#user-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    
+    
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 2px solid #C6C6C6;
+    height: 67px;
+    background: #FFF;
+}
+
+h1, h2, p {
+    font-size: 13px;
+}
+
+/*section*/
+.content {
+    margin-bottom: 25px;
+}
+section {
+    background: #FFF;
+}
+/*user-info*/
+
+.user-info {
+    display: flex;
+    align-items: center;
+    padding: 15px
+}
+.user-photo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    
+}
+
+.info-container {
+    padding-left: 10px;
+}
+
+.name {
+font-weight: 700;
+margin-bottom: 0;
+text-align: start;
+
+
+}
+
+.location {
+font-weight: 400;
+margin-top: 3px;
+text-align: start;
+
+}
+
+/*post-imagen*/
+
+.post-img {
+    width: 400px;
+    height: 400px;
+    margin: 0;
+    
+}
+
+/*post-body*/
+
+.post-body {
+    text-align: start;
+    padding: 15px 13px;
+}
+.action-icons {
+    
+}
+
+.icon {
+    width: 25px;
+    height: 25px;
+    margin-right: 20px;
+    
+}
+.icon:hover, .icon:focus {
+    opacity: 0.5;
+}
+
+.like-count {
+    margin-top: 15px;
+   font-weight: 700;
+    font-style: Bold;
+    
+}
+
+.username-caption span {
+   
+font-weight: 700;
+font-style: Bold;
+    
+}
+
