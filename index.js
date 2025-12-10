@@ -33,7 +33,7 @@ const userInfo = document.getElementById('user-info')
 function getArrayOfPost(x) {
    
   for (let info of posts) {
-        userInfo.innerHTML =
+        userInfo.innerHTML +=
      `<div id='user-info'>
                 <div class='flex-sistem'>
                 <img class='user-photo' id='user-avatar' src='${info.avatar}'>
