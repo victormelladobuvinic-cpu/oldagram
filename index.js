@@ -28,7 +28,38 @@ const posts = [
     }
 ]
 
-for (let i = 0; i < posts.length; i++) {
-    console.log( posts[i])
-}
+const userInfo = document.getElementById('user-info')
+
+function getArrayOfPost(x) {
+   
+  for (let info of posts) {
+        userInfo.innerHTML =
+     `<div id='user-info'>
+                <div class='flex-sistem'>
+                <img class='user-photo' id='user-avatar' src='${info.avatar}'>
+                <div class='info-container'>
+                    <h1 id='user-name' class='name'>${info.name}</h1>
+                    <h2 class='location' id='user-location'>${info.location}</h2>
+                </div>
+                </div>
+            </div>
+            <div class='post'>
+            <img  class='post-img' id='user-post' src='${info.post}'>
+            </div>
+            <div class='post-body'>
+                <div class='action-icons'>
+                    <img class='icon' src='images/icon-heart.png'>
+                    <img class='icon' src='images/icon-comment.png'>
+                    <img class='icon' src='images/icon-dm.png'>
+                </div>
+                <p class='like-count' id='likes'>21,492 likes</p>
+                <p class='username-caption' id='user-comment'><span>${info.username}</span>${info.comment}</p>
+     </div>`      
+    
+    
+  }
+  
+   }
+   
+   getArrayOfPost(posts)
 
